@@ -12,6 +12,7 @@ A curated list of benchmarks and resources to help you pick the right sandbox fo
 | [The Agent Sandbox Taxonomy](https://github.com/kajogo777/the-agent-sandbox-taxonomy) | Taxonomy and classification framework for agent sandboxes by George Fahmy, founder of [Stakpak](https://stakpak.dev/). |
 | [Ryan Vogel's Sandbox Experiments](https://x.com/ryanvogel/status/2024266375825363207) | Hands-on experimentation thread on sandbox providers. |
 | [Nathan Flurry's Cost Comparison](https://claude.ai/public/artifacts/5a2a8a9d-4af3-4524-a04f-92f4f92629a7) | Hourly and monthly cost comparison across sandbox providers by Nathan Flurry from [Rivet](https://rivet.dev/). |
+| [Agent Sandbox Benchmarks](https://agentsandboxbenchmarks.com) | Cost, speed, and reliability benchmarks across 30 AI agent sandbox providers, measured by cost per completed agent task ([open-source harness](https://github.com/Dedicat-Cloud/yet-another-ai-sandbox-benchmark)). |
 
 ## Our Take
 
